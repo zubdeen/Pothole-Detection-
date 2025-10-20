@@ -1,0 +1,22 @@
+# Ignore dataset images
+datasets/
+
+# Ignore trained models
+models/
+
+# Ignore Jupyter autosave files
+.ipynb_checkpoints/
+
+# Ignore large files and temporary outputs
+*.h5
+*.keras
+*.pkl
+*.npy
+*.csv
+
+# Python cache
+__pycache__/
+*.pyc
+
+.vscode/
+.idea/
